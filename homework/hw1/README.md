@@ -26,7 +26,7 @@ port     8080 on 127.0.0.1 is in use (fine if your Platform cluster is already r
 
 ### L1.1-kind-cluster
 
-(images/Day1-Argo.png)
+![screenshot](images/Day1-Argo.png)
 
 ### L1.2-kagent-install
 
@@ -103,11 +103,11 @@ agentgatewaybackend.agentgateway.dev/llm   True       26h
 
 ### L1.4-hello-agent
 
-(images/Day1Langfuse.png)
+![screenshot](images/Day1Langfuse.png)
 
 ### L1.5-suspend-resume
 
-(images/Day1Agent1.png)
+![screenshot](images/Day1Agent1.png)
 
 
 
